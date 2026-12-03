@@ -16,7 +16,9 @@
 
    This creates `.venv/` with Python ≥ 3.12 and all dependencies (including the dev group with `ipykernel`).
 
-3. Put the data file `SFTF_stack_00001.tif` in this folder, next to the notebook.
+## Data
+
+The tutorial uses an example two-photon recording from mouse visual cortex, published on Zenodo: [doi:10.5281/zenodo.24777082](https://doi.org/10.5281/zenodo.24777082) (CC-BY-4.0). The first cell of the notebook downloads it (2.5 GB) into `data/` on first run.
 
 ## Running the notebook
 
@@ -31,4 +33,4 @@ The notebook uses a CUDA or Apple Silicon (MPS) GPU if it finds one, otherwise t
 
 ## Running on Google Colab
 
-Upload the notebook to Colab and put `SFTF_stack_00001.tif` in `MyDrive/image-analysis/` on your Google Drive. The first cell mounts Drive and finds the data there. Choose a GPU runtime (Runtime → Change runtime type → T4 GPU).
+Upload the notebook to Colab and choose a GPU runtime (Runtime → Change runtime type → T4 GPU). The data is downloaded into the Colab session, so it is downloaded again in each new session.
